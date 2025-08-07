@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#FAF9E6"
+    tools:context=".LessonActivity">
+
+    <Button
+        android:id="@+id/logoutBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="0dp"
+        android:layout_marginEnd="0dp"
+        android:backgroundTint="#CCFFCC"
+        android:text="Log Out"
+        android:textColor="#000000"
+        app:strokeWidth="1dp" />
+
+    <TextView
+        android:id="@+id/tvHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:background="#CCFFCC"
+        android:gravity="center"
+        android:padding="16dp"
+        android:text="บทเรียน"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Lesson Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvHeader"
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnLesson1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#CCFFCC"
+            android:text="บทที่ 1 ชนิดข้อมูล"
+            android:textColor="#000"
+            app:strokeWidth="1dp" />
+
+        <Button
+            android:id="@+id/btnLesson2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#CCFFCC"
+            android:text="บทที่ 2 ตัวแปร"
+            android:textColor="#000"
+            app:strokeWidth="1dp" />
+
+        <Button
+            android:id="@+id/btnLesson3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#CCFFCC"
+            android:text="บทที่ 3 ตัวดำเนินการ"
+            android:textColor="#000"
+            app:strokeWidth="1dp" />
+
+        <Button
+            android:id="@+id/btnLesson4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#CCFFCC"
+            android:text="บทที่ 4 คำสั่งควบคุม"
+            android:textColor="#000"
+            app:strokeWidth="1dp" />
+
+        <Button
+            android:id="@+id/btnLesson5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#CCFFCC"
+            android:text="บทที่ 5 ฟังก์ชัน"
+            android:textColor="#000"
+            app:strokeWidth="1dp" />
+    </LinearLayout>
+
+    <!-- Bottom Navigation Bar -->
+    <LinearLayout
+        android:id="@+id/bottomMenu"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:background="#CCFFCC"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <!-- ปุ่ม: บทเรียน -->
+        <LinearLayout
+            android:id="@+id/btnlesson"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/book" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="บทเรียน"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- ปุ่ม: แบบทดสอบ -->
+        <LinearLayout
+            android:id="@+id/btnquiz"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/quiz" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="แบบทดสอบ"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- ปุ่ม: สรุปคะแนน -->
+        <LinearLayout
+            android:id="@+id/btnsummary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/scoreboard" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="สรุปคะแนน"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

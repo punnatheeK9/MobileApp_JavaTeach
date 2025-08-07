@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:layout_editor_absoluteX="1dp"
+    tools:layout_editor_absoluteY="1dp"
+    android:fillViewport="true"
+    tools:context=".Lesson1_Activity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/textView28"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="ผลลัพธ์ :"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.047"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView4" />
+
+        <TextView
+            android:id="@+id/textView30"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="ผลลัพธ์ :"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.047"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView6" />
+
+        <TextView
+            android:id="@+id/textView18"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="บทที่ 1 ชนิดข้อมูล"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.498"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView19"
+            android:layout_width="387dp"
+            android:layout_height="88dp"
+            android:layout_marginTop="76dp"
+            android:text="ชนิดข้อมูลใน Java (Java Data Types) เบื้องต้น Java เป็น ภาษาที่ต้องกำหนดชนิดของตัวแปร  (Strongly Typed Language) ซึ่งหมายความว่า ทุกตัวแปรต้องมีชนิดข้อมูลที่แน่นอน ก่อนใช้งาน"
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView20"
+            android:layout_width="387dp"
+            android:layout_height="88dp"
+            android:layout_marginTop="188dp"
+            android:text="แบ่งชนิดข้อมูลใน Java ออกเป็น 2 ประเภทหลัก 1. ชนิดข้อมูลดั้งเดิม (Primitive Data Types) 2. ชนิดข้อมูลอ้างอิง (Reference Data Types)"
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView21"
+            android:layout_width="387dp"
+            android:layout_height="88dp"
+            android:layout_marginTop="300dp"
+            android:text="ชนิดข้อมูลดั้งเดิม (Primitive Data Types) เป็นชนิดข้อมูลพื้นฐานที่ Java กำหนดมาให้ใช้งานโดย ตรง มีทั้งหมด 8 ชนิด ได้แก่"
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="381dp"
+            android:layout_height="181dp"
+            android:layout_marginTop="412dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/lesson_one" />
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="375dp"
+            android:layout_height="533dp"
+            android:layout_marginTop="604dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/lesson_onetwo" />
+
+        <ImageView
+            android:id="@+id/imageView3"
+            android:layout_width="229dp"
+            android:layout_height="315dp"
+            android:layout_marginTop="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.04"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView24"
+            app:srcCompat="@drawable/lesson_onettree" />
+
+        <TextView
+            android:id="@+id/textView24"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="ผลลัพธ์ :"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.03"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView2" />
+
+        <TextView
+            android:id="@+id/textView25"
+            android:layout_width="387dp"
+            android:layout_height="108dp"
+            android:layout_marginTop="1580dp"
+            android:text="การแปลงชนิดข้อมูล (Type Casting)  การแปลงชนิดข้อมูลสามารถทำได้ 2 วิธี Implicit Casting (การแปลงอัตโนมัติ) → แปลงจากชนิดเล็กไปใหญ่ Explicit Casting (การแปลงแบบระบุเอง) → แปลงจากชนิดใหญ่ไปเล็ก"
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView31"
+            android:layout_width="387dp"
+            android:layout_height="108dp"
+            android:layout_marginTop="2460dp"
+            android:text="สรุปสั้น ๆ Java มี Primitive Types (ข้อมูลพื้นฐาน 8 ชนิด) และ Reference Types (ข้อมูลอ้างอิง เช่น String, Array) Implicit Casting → แปลงจากชนิดเล็กไปใหญ่ได้อัตโนมัติ Explicit Casting → ต้องกำหนดเองเมื่อแปลงจากใหญ่ไปเล็ก ค่าคงที่ ใช้ final เพื่อให้ตัวแปรเปลี่ยนค่าไม่ได้ "
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.636"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView26"
+            android:layout_width="258dp"
+            android:layout_height="38dp"
+            android:layout_marginTop="1532dp"
+            android:text="การแปลงชนิดข้อมูล (Type Casting)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.048"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView27"
+            android:layout_width="258dp"
+            android:layout_height="38dp"
+            android:layout_marginTop="1704dp"
+            android:text="1 ตัวอย่างการใช้ String (ข้อความ)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.055"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView29"
+            android:layout_width="285dp"
+            android:layout_height="36dp"
+            android:layout_marginTop="20dp"
+            android:text="2 Explicit Casting (แปลงแบบระบุเอง)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.065"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView5" />
+
+        <ImageView
+            android:id="@+id/imageView4"
+            android:layout_width="328dp"
+            android:layout_height="203dp"
+            android:layout_marginTop="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.487"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView27"
+            app:srcCompat="@drawable/lesson_onefour" />
+
+        <ImageView
+            android:id="@+id/imageView5"
+            android:layout_width="148dp"
+            android:layout_height="57dp"
+            android:layout_marginTop="20dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.063"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView28"
+            app:srcCompat="@drawable/lesson_onefive" />
+
+        <ImageView
+            android:id="@+id/imageView6"
+            android:layout_width="361dp"
+            android:layout_height="179dp"
+            android:layout_marginTop="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.347"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView29"
+            app:srcCompat="@drawable/lesson_onesix" />
+
+        <ImageView
+            android:id="@+id/imageView7"
+            android:layout_width="228dp"
+            android:layout_height="81dp"
+            android:layout_marginTop="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.093"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView30"
+            app:srcCompat="@drawable/lesson_oneseven" />
+
+        <Button
+            android:id="@+id/backBtn"
+            android:layout_width="162dp"
+            android:layout_height="46dp"
+            android:layout_marginTop="36dp"
+            android:text="กลับไปหน้าหลัก"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.044"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView31" />
+
+        <Button
+            android:id="@+id/nextBtn"
+            android:layout_width="162dp"
+            android:layout_height="46dp"
+            android:layout_marginTop="36dp"
+            android:text="หน้าถัดไป"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.951"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView31" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

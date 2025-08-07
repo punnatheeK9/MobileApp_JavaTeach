@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:layout_editor_absoluteX="1dp"
+    tools:layout_editor_absoluteY="1dp"
+    android:fillViewport="true"
+    tools:context=".Lesson4_Activity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/textView18"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="บทที่ 4 คําสั่งควบคุม"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.498"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView17"
+            android:layout_width="374dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="64dp"
+            android:text="คำสั่งควบคุมใน Java (Java Control Statements) เบื้องต้น"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.333"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView22"
+            android:layout_width="374dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="268dp"
+            android:text="คำสั่งเงื่อนไข (Conditional Statements)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.333"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView20"
+            android:layout_width="387dp"
+            android:layout_height="121dp"
+            android:layout_marginTop="136dp"
+            android:text="คำสั่งควบคุม (Control Statements) ใช้สำหรับควบคุมลำดับการทำงานของโปรแกรมใน Java ซึ่งสามารถแบ่งออกเป็น 3 ประเภทหลัก ได้แก่ คำสั่งเงื่อนไข (Conditional Statements) คำสั่งวนซ้ำ (Looping Statements) คำสั่งควบคุมการทำงานของลูป (Jump Statements)"
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.685"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView23"
+            android:layout_width="387dp"
+            android:layout_height="121dp"
+            android:layout_marginTop="348dp"
+            android:text="  ใช้ในการตัดสินใจว่าควรให้โปรแกรมทำงานในทิศทางใด  1.1 if Statement ใช้เมื่อต้องการให้โปรแกรมทำงานตามเงื่อนไขที่กำหนด"
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.542"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView32"
+            android:layout_width="372dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="640dp"
+            android:text="2 if-else Statement ใช้เมื่อมีสองทางเลือก "
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.457"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView33"
+            android:layout_width="372dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="972dp"
+            android:text="3 if-else if-else Statement ใช้เมื่อมีหลายเงื่อนไข "
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.52"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView34"
+            android:layout_width="372dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="1228dp"
+            android:text="4 switch-case Statement ใช้เมื่อมีหลายเงื่อนไขที่เป็นค่าคงที่ "
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.52"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView35"
+            android:layout_width="372dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="1800dp"
+            android:text="1 for Loop ใช้เพื่อทำให้โปรแกรมทำซ้ำในบางส่วน "
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.52"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView36"
+            android:layout_width="377dp"
+            android:layout_height="75dp"
+            android:layout_marginTop="2124dp"
+            android:text="2 while Loop ใช้เมื่อจำนวนรอบไม่แน่นอน  แต่ทำซ้ำจนกว่าเงื่อนไขจะเป็นเท็จ "
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.38"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView37"
+            android:layout_width="377dp"
+            android:layout_height="75dp"
+            android:layout_marginTop="2488dp"
+            android:text="3 do-while Loop ใช้เมื่อเราต้องการให้โค้ดทำงานอย่างน้อย 1 ครั้งก่อนตรวจสอบเงื่อนไข "
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.511"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView39"
+            android:layout_width="377dp"
+            android:layout_height="75dp"
+            android:layout_marginTop="2808dp"
+            android:text="คำสั่งควบคุมการทำงานของลูป (Jump Statements) ใช้เพื่อเปลี่ยนลำดับการทำงานของโปรแกรม "
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.403"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView48"
+            android:layout_width="377dp"
+            android:layout_height="75dp"
+            android:layout_marginTop="2904dp"
+            android:text="1 break Statement ใช้เพื่อหยุดลูปทันที "
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.451"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView51"
+            android:layout_width="377dp"
+            android:layout_height="75dp"
+            android:layout_marginTop="3520dp"
+            android:text="2 continue Statement ใช้เพื่อข้ามคำสั่งที่เหลือในรอบปัจจุบัน แล้วไปทำรอบถัดไป "
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.422"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView54"
+            android:layout_width="377dp"
+            android:layout_height="75dp"
+            android:layout_marginTop="4232dp"
+            android:text="3 return Statement ใช้เพื่อออกจากเมธอดทันที ทำรอบถัดไป "
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.483"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView57"
+            android:layout_width="377dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="4920dp"
+            android:text="คำสั่งเงื่อนไข: if-else, switch-case ใช้สำหรับตัดสินใจ คำสั่งวนซ้ำ: for, while, do-while ใช้เพื่อทำซ้ำ คำสั่งควบคุมการทำงานของลูป: break, continue, return ใช้เพื่อควบคุมลูป"
+            android:textSize="16sp"
+            android:textStyle="normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.484"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView27"
+            android:layout_width="269dp"
+            android:layout_height="77dp"
+            android:layout_marginTop="1704dp"
+            android:text="คำสั่งวนซ้ำ (Looping Statements) ใช้เพื่อทำให้โปรแกรมทำซ้ำในบางส่วน "
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.202"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView50"
+            android:layout_width="76dp"
+            android:layout_height="53dp"
+            android:layout_marginTop="3232dp"
+            android:text="ผลลัพธ์"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.089"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView53"
+            android:layout_width="76dp"
+            android:layout_height="53dp"
+            android:layout_marginTop="3868dp"
+            android:text="ผลลัพธ์"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.073"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView55"
+            android:layout_width="76dp"
+            android:layout_height="53dp"
+            android:layout_marginTop="4532dp"
+            android:text="ผลลัพธ์"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.076"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView56"
+            android:layout_width="76dp"
+            android:layout_height="53dp"
+            android:layout_marginTop="4824dp"
+            android:text="สรุป"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.072"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/imageView15"
+            android:layout_width="373dp"
+            android:layout_height="140dp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.51"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView23"
+            app:srcCompat="@drawable/lesson_fourone" />
+
+        <ImageView
+            android:id="@+id/imageView16"
+            android:layout_width="301dp"
+            android:layout_height="240dp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.504"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView32"
+            app:srcCompat="@drawable/lesson_fourtwo" />
+
+        <ImageView
+            android:id="@+id/imageView23"
+            android:layout_width="253dp"
+            android:layout_height="152dp"
+            android:layout_marginTop="28dp"
+            app:layout_constraintTop_toBottomOf="@+id/textView33"
+            app:srcCompat="@drawable/lesson_fourtree"
+            tools:layout_editor_absoluteX="85dp" />
+
+        <ImageView
+            android:id="@+id/imageView24"
+            android:layout_width="360dp"
+            android:layout_height="355dp"
+            android:layout_marginTop="28dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView34"
+            app:srcCompat="@drawable/lesson_fourfour" />
+
+        <ImageView
+            android:id="@+id/imageView25"
+            android:layout_width="342dp"
+            android:layout_height="221dp"
+            android:layout_marginTop="32dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView35"
+            app:srcCompat="@drawable/lesson_fourfive" />
+
+        <ImageView
+            android:id="@+id/imageView26"
+            android:layout_width="340dp"
+            android:layout_height="239dp"
+            android:layout_marginStart="48dp"
+            android:layout_marginTop="32dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView36"
+            app:srcCompat="@drawable/lesson_foursix" />
+
+        <ImageView
+            android:id="@+id/imageView29"
+            android:layout_width="361dp"
+            android:layout_height="185dp"
+            android:layout_marginTop="36dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.491"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView37"
+            app:srcCompat="@drawable/lesson_fourseven" />
+
+        <ImageView
+            android:id="@+id/imageView30"
+            android:layout_width="345dp"
+            android:layout_height="203dp"
+            android:layout_marginTop="28dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.478"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView48"
+            app:srcCompat="@drawable/lesson_foureight" />
+
+        <ImageView
+            android:id="@+id/imageView33"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.63"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView50"
+            app:srcCompat="@drawable/lesson_fourtwelve" />
+
+        <ImageView
+            android:id="@+id/imageView35"
+            android:layout_width="364dp"
+            android:layout_height="238dp"
+            android:layout_marginTop="12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.523"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView51"
+            app:srcCompat="@drawable/lesson_foureight" />
+
+        <ImageView
+            android:id="@+id/imageView36"
+            android:layout_width="279dp"
+            android:layout_height="258dp"
+            android:layout_marginTop="36dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView53"
+            app:srcCompat="@drawable/lesson_fournine" />
+
+        <ImageView
+            android:id="@+id/imageView37"
+            android:layout_width="334dp"
+            android:layout_height="179dp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView54"
+            app:srcCompat="@drawable/lesson_fourten" />
+
+        <ImageView
+            android:id="@+id/imageView38"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.46"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView55"
+            app:srcCompat="@drawable/lesson_foureleven" />
+
+        <Button
+            android:id="@+id/backBtn"
+            android:layout_width="152dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="96dp"
+            android:text="กลับไปหน้าหลัก"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.089"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView57" />
+
+        <Button
+            android:id="@+id/nextBtn"
+            android:layout_width="152dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="96dp"
+            android:text="ไปหน้าถัดไป"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.95"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView57" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
